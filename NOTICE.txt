@@ -1,0 +1,1 @@
+SO-101 interactive model: sampled and transformed from TheRobotStudio/SO-ARM100. Apache License 2.0, see assets/LICENSE.
