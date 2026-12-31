@@ -146,3 +146,11 @@ details img,.formula{margin-top:16px}
 .summaryplot strong{float:right}
 .summaryplot i{display:block;height:13px;background:#8298b9;border-radius:3px;margin:7px 0 19px}
 .summaryplot i:last-of-type{background:#184fcf}
+
+#factory{margin:22px 0 18px;color:var(--text);font-size:14px}
+#factory h4{margin:0 0 10px;color:var(--ink);font-size:18px;line-height:1.4}
+#factory video{width:100%;display:block;aspect-ratio:16/9;background:#112739;border-radius:9px}
+#factory figcaption{margin:12px 0}
+#factory summary,#factory a{color:var(--blue);cursor:pointer}
+#factory details p{font-size:14px;margin:9px 0}
+#factory small{display:block;margin-top:10px;font-size:12px;color:#59697e}
